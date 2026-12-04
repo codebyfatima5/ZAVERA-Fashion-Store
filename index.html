@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ZAVÉRA — Modern fashion, timeless essentials and effortless style.">
+
+    <title>ZAVÉRA | Modern Fashion Store</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        COMPLIMENTARY SHIPPING ON ORDERS OVER $100
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+
+        <button class="menu icon" id="menuToggle" aria-label="Open menu">
+            ☰
+        </button>
+
+        <a href="#" class="logo">
+            ZAVÉRA<span>®</span>
+        </a>
+
+        <nav id="nav">
+            <a href="#shop" data-category="All">Shop All</a>
+            <a href="#shop" data-category="Women">Women</a>
+            <a href="#shop" data-category="Men">Men</a>
+            <a href="#shop" data-category="Accessories">Accessories</a>
+            <a href="#story">Our Story</a>
+        </nav>
+
+        <div class="actions">
+
+            <button class="icon" id="searchToggle" aria-label="Search">
+                ⌕
+            </button>
+
+            <button class="bag" id="cartToggle">
+                BAG <b id="bagCount">0</b>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Search -->
+    <section class="search" id="searchPanel">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search pieces and styles..."
+        >
+
+        <button id="closeSearch">
+            CLOSE
+        </button>
+
+    </section>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2200&q=88"
+                alt="Zavera fashion collection"
+            >
+
+            <div class="shade"></div>
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    THE NEW SEASON / 01
+                </p>
+
+                <h1>
+                    Make room<br>
+                    for <em>more.</em>
+                </h1>
+
+                <p>
+                    Thoughtful pieces. Effortless presence.<br>
+                    Meet the latest expression of everyday style.
+                </p>
+
+                <a href="#shop" class="button light">
+                    EXPLORE THE COLLECTION ↗
+                </a>
+
+            </div>
+
+            <small class="hero-note">
+                DESIGNED FOR THE WAY YOU MOVE — 2026
+            </small>
+
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro" id="story">
+
+            <p class="eyebrow dark">
+                A MORE CONSIDERED WARDROBE
+            </p>
+
+            <h2>
+                Less, but with<br>
+                <em>intention.</em>
+            </h2>
+
+            <p>
+                ZAVÉRA brings together modern silhouettes,
+                versatile layers and the little details
+                that make a piece feel like yours.
+            </p>
+
+        </section>
+
+        <!-- Shop Section -->
+        <section class="shop" id="shop">
+
+            <div class="heading">
+
+                <div>
+                    <p class="eyebrow dark">
+                        CURATED FOR EVERY DAY
+                    </p>
+
+                    <h2>Shop the edit</h2>
+                </div>
+
+                <small id="count">
+                    21 PIECES
+                </small>
+
+            </div>
+
+            <!-- Filters and Sorting -->
+            <div class="toolbar">
+
+                <div class="filters" id="filters">
+
+                    <button class="active" data-filter="All">
+                        All pieces
+                    </button>
+
+                    <button data-filter="Women">
+                        Women
+                    </button>
+
+                    <button data-filter="Men">
+                        Men
+                    </button>
+
+                    <button data-filter="Accessories">
+                        Accessories
+                    </button>
+
+                </div>
+
+                <label>
+                    SORT BY
+
+                    <select id="sort">
+
+                        <option value="featured">
+                            Featured
+                        </option>
+
+                        <option value="low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="high">
+                            Price: High to Low
+                        </option>
+
+                        <option value="name">
+                            Name: A to Z
+                        </option>
+
+                    </select>
+
+                </label>
+
+            </div>
+
+            <!-- Products are loaded through JavaScript -->
+            <div class="grid" id="products"></div>
+
+            <!-- Empty Search Result -->
+            <p class="empty" id="empty" hidden>
+
+                No pieces found.
+
+                <button id="reset">
+                    Clear filters
+                </button>
+
+            </p>
+
+        </section>
+
+        <!-- Brand Statement -->
+        <section class="statement">
+
+            <img
+                src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=85"
+                alt="Fashion editorial collection"
+            >
+
+            <div>
+
+                <p class="eyebrow">
+                    THE ZAVÉRA POINT OF VIEW
+                </p>
+
+                <h2>
+                    Wear what<br>
+                    <em>moves you.</em>
+                </h2>
+
+                <a href="#shop">
+                    FIND YOUR EVERYDAY PIECE ↗
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+
+            <p class="eyebrow dark">
+                A NOTE FROM US
+            </p>
+
+            <h2>
+                Good things,<br>
+                <em>occasionally.</em>
+            </h2>
+
+            <p>
+                Be first to hear about new arrivals
+                and thoughtful edits.
+            </p>
+
+            <form id="newsletter">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <button type="submit">
+                    SIGN ME UP ↗
+                </button>
+
+            </form>
+
+            <small id="newsletterNote">
+                By subscribing, you agree to receive ZAVÉRA updates.
+            </small>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="foot">
+
+            <a href="#" class="logo">
+                ZAVÉRA<span>®</span>
+            </a>
+
+            <p>
+                Modern essentials for wherever<br>
+                the day takes you.
+            </p>
+
+            <div>
+
+                <a href="#shop">Shop</a>
+
+                <a href="#story">Our Story</a>
+
+                <a href="mailto:hello@zavera.example">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <small>
+            © 2026 ZAVÉRA STUDIO
+        </small>
+
+        <small>
+            MADE FOR EVERY DAY.
+        </small>
+
+        <a href="#">
+            BACK TO TOP ↑
+        </a>
+
+    </footer>
+
+    <!-- Background Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Shopping Cart Drawer -->
+    <aside class="drawer" id="drawer">
+
+        <div class="drawer-head">
+
+            <div>
+
+                <p class="eyebrow dark">
+                    YOUR SELECTION
+                </p>
+
+                <h2>
+                    Your bag
+                    <small id="drawerCount">(0)</small>
+                </h2>
+
+            </div>
+
+            <button id="closeCart" class="close">
+                ×
+            </button>
+
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div id="cartEmpty" class="cart-empty">
+
+            ✳
+
+            <p>
+                Your bag is taking a little breather.
+            </p>
+
+            <button id="continue">
+                CONTINUE SHOPPING
+            </button>
+
+        </div>
+
+        <div id="cartFooter" class="cart-footer">
+
+            <p>
+                <span>Subtotal</span>
+                <b id="subtotal">$0.00</b>
+            </p>
+
+            <small>
+                Shipping and taxes calculated at checkout.
+            </small>
+
+            <button class="button dark" id="checkout">
+                CONTINUE TO CHECKOUT ↗
+            </button>
+
+            <small>
+                Demo store — no payment service is connected.
+            </small>
+
+        </div>
+
+    </aside>
+
+    <!-- Product Quick View -->
+    <div class="quick" id="quick">
+
+        <button class="close" id="closeQuick">
+            ×
+        </button>
+
+        <div id="quickContent"></div>
+
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
